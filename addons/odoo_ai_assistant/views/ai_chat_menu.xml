@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <record id="view_ai_chat_form" model="ir.ui.view">
+            <field name="name">ai.chat.form</field>
+            <field name="model">ai.chat</field>
+            <field name="arch" type="xml">
+                <form string="AI Chat">
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="message"/>
+                            <field name="response"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_ai_chat_tree" model="ir.ui.view">
+            <field name="name">ai.chat.tree</field>
+            <field name="model">ai.chat</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="message"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="action_ai_chat" model="ir.actions.act_window">
+            <field name="name">AI Chat</field>
+            <field name="res_model">ai.chat</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem id="menu_ai_chat_root" name="AI Assistant"/>
+        <menuitem id="menu_ai_chat"
+                  name="AI Chat"
+                  parent="menu_ai_chat_root"
+                  action="action_ai_chat"/>
+
+    </data>
+</odoo>

@@ -1,0 +1,21 @@
+<odoo>
+    <record id="view_ai_chat_form" model="ir.ui.view">
+        <field name="name">ai.chat.form</field>
+        <field name="model">ai.chat</field>
+        <field name="arch" type="xml">
+            <form string="AI Image Chat">
+                <sheet>
+                    <group>
+                        <field name="image" filename="filename"/>
+                        <field name="question" placeholder="Ask a question about the image..."/>
+                        <button name="action_ask_ai"
+                                type="object"
+                                string="Ask AI"
+                                class="btn-primary"/>
+                        <field name="answer" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

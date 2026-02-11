@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+easyocr
+opencv-python
+numpy
+torch
+sentence-transformers
+qdrant-client
+groq
+redis
+python-dotenv
+pdf2image
+pillow
